@@ -5,12 +5,15 @@ To write a python program to find the Eigenvalues and Eigen Vectors
 1. 	Hardware – PCs
 2. 	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-```
-Step1 : Import the numpy module to use the built-in functions for calculation.
-Step 2: Prepare the lists from each equations and assign in np.array()
-Step 3: Using the np.linalg.eig(), we get two results (first is eigenvalue and second is eigenvector) of the given matrix.
-Step 4: End the program
-```
+
+**Step 1:** Import the `numpy` module using `import numpy as np` to use its built-in functions for calculation.
+
+**Step 2:** Prepare the matrix from the given values row by row and assign it to `np.array()`, since the matrix must be square for eigenvalues to exist.
+
+**Step 3:** Apply the `np.linalg.eig()` function on the matrix, which returns two results — the first is the array of eigenvalues and the second is the array whose columns are the corresponding eigenvectors.
+
+**Step 4:** Print the eigenvalues and eigenvectors, then end the program.
+
 ## Program:
 ```
 import os
